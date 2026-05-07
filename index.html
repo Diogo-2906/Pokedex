@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
       <meta charset="UTF-8">
@@ -9,27 +9,27 @@
 </head>
 
 <body>
-      <h1>Poke <span>dex</span></h1>
-      <div class="busca">
-            <input type="text" id="input" placeholder="Digite o nome ou número">
-            <button onclick="buscarPokemon()">Buscar</button>
 
+      <h1>Poke<span>dex</span></h1>
+
+      <div class="busca">
+            <input type="text" id="input" placeholder="Digite o nome ou número..." />
+            <button onclick="buscarPokemon()">Buscar</button>
       </div>
 
       <div id="erro" class="erro"></div>
+
       <div id="card" class="card">
-            <img src="" alt="" id="imagem">
+            <img id="imagem" src="" alt="" />
             <div class="info">
                   <span id="numero"></span>
                   <h2 id="nome"></h2>
-                  <div id="tipo"></div>
+                  <div id="tipos"></div>
                   <div id="stats"></div>
-
             </div>
       </div>
 
-
-      <Script src="script.js"></Script>
+      <script src="script.js"></script>
 </body>
 
 </html>

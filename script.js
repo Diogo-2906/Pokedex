@@ -24,7 +24,7 @@ async function buscarPokemon() {
             document.getElementById('numero').textContent = `#${String(dados.id).padStart(3, '0')}`;
             document.getElementById('nome').textContent = dados.name;
 
-            document.getElementById('tipos').innerHTM - L = dados.types
+            document.getElementById('tipos').innerHTML = dados.types
                   .map(t => `<span class="tipo tipo-${t.type.name}">${t.type.name}</span>`)
                   .join('');
 
